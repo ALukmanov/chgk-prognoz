@@ -13522,7 +13522,7 @@
       "totalQuestions": 36,
       "fieldAvg": 0,
       "mask": "",
-      "trueDL": 3.0,
+      "trueDL": 3.73353,
       "editors": [
         "Скиренко Андрей Сергеевич",
         "Савочкин Артём Сергеевич",
@@ -13554,7 +13554,8 @@
           "name": "Новосёлова Полина Владимировна"
         }
       ],
-      "declaredDL": 3.0
+      "declaredDL": 3.0,
+      "dlIsForecast": false
     }
   ]
 }
